@@ -31,6 +31,8 @@ class Solution:
 
         # we can optimize it if we put the matches counter which will count the character that are matching in both the freq counter if the matches equal to 26 then we will return True, from this we not need to compare freq counter every time and we can make it using array 
 
+        # TC - 26 + n
+
 
         if len(s1) > len(s2): return False
         
